@@ -4,6 +4,7 @@ include $(CLEAR_VARS)
 include $(CLEAR_TBLGEN_VARS)
 
 TBLGEN_TABLES := \
+  AttrList.inc \
   AttrParsedAttrList.inc \
   Attrs.inc \
   CommentCommandList.inc \
